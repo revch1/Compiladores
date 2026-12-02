@@ -1,0 +1,5 @@
+make clean
+make
+./build/SlimC tests/correcto.c
+./build/SlimC tests/errores.c
+
